@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pankaj Rathod | Portfolio</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-links">
+                <a href="#" class="nav-item">Home</a>
+                <a href="#projects" class="nav-item">Projects</a>
+                <a href="#about" class="nav-item">About</a>
+                <a href="#contact" class="nav-item">Contact</a>
+            </div>
+            <div class="social-links">
+                <a href="#" class="nav-item" aria-label="LinkedIn">
+                    <i class="fa-brands fa-linkedin"></i>
+                </a>
+                <a href="#" class="nav-item" aria-label="Instagram">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+                <a href="#" class="nav-item" aria-label="GitHub">
+                    <i class="fa-brands fa-github"></i>
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-text">
+                <h1>Pankaj Rathod</h1>
+                <p>CSE Diploma Student | Python Full Stack Intern @ Wisdom Sprouts</p>
+                <p>Learning Django, Flask, React, SQL</p>
+                <button class="btn">
+                    More Info <i class="fa-solid fa-angle-right"></i>
+                </button>
+            </div>
+            <div class="hero-image">
+                <img src="https://img.freepik.com/premium-vector/business-global-economy_24877-41082.jpg" alt="Developer illustration">
+            </div>
+        </section>
+
+        <section id="projects" class="projects">
+            <h2 class="section-title">Projects</h2>
+            <div class="project-grid">
+                <article class="project-card">
+                    <img src="./images/c.png" alt="Library Management System">
+                    <h3>C Language Project</h3>
+                    <p>Library Management System</p>
+                    <div class="project-links">
+                        <button class="btn">Live Demo</button>
+                        <button class="btn btn-outline">Source Code</button>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <img src="./images/cupcake.jpg" alt="Cupcake Website">
+                    <h3>UI / UX Project</h3>
+                    <p>Responsive Cupcake Website</p>
+                    <div class="project-links">
+                        <button class="btn">Live Demo</button>
+                        <button class="btn btn-outline">Source Code</button>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <img src="./images/car.jpg" alt="Car Website">
+                    <h3>UI / UX Project</h3>
+                    <p>Car Website</p>
+                    <div class="project-links">
+                        <button class="btn">Live Demo</button>
+                        <button class="btn btn-outline">Source Code</button>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="about" class="about">
+            <h2 class="section-title">Personal Info</h2>
+            <address class="contact-info">
+                <ul>
+                    <li><strong>Email:</strong> <a href="mailto:pankajrathod.80555@gmail.com">pankajrathod.80555@gmail.com</a></li>
+                    <li><strong>Phone:</strong> <a href="tel:8484827182">8484827182</a></li>
+                    <li><strong>Address:</strong> Sane Chowk Chikhali, Pune 411062</li>
+                </ul>
+            </address>
+        </section>
+
+        <section id="contact" class="contact">
+            <h2 class="section-title">Contact Me</h2>
+            <form class="contact-form" method="post">
+                <input type="text" id="name" name="fullName" placeholder="Enter your name" required>
+                <input type="email" id="email" name="userEmail" placeholder="Enter a valid email" required>
+                <textarea name="message" rows="6" placeholder="Your message..." required></textarea>
+                <button type="submit" class="btn">Send Message</button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 Pankaj Rathod. All rights reserved.</p>
+        <a href="#" class="back-to-top" aria-label="Back to top">
+            <i class="fa-solid fa-angle-up"></i>
+        </a>
+    </footer>
+</body>
+</html>
